@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#bd765f"/><stop offset="1" stop-color="#702f32"/></linearGradient>
+    <pattern id="p" width="34" height="34" patternUnits="userSpaceOnUse"><rect width="34" height="34" fill="#b95f56"/><path d="M0 17h34M17 0v34" stroke="#efc799" stroke-width="3"/><circle cx="17" cy="17" r="5" fill="#5f3b34"/></pattern>
+  </defs>
+  <rect width="700" height="900" fill="url(#bg)"/>
+  <path d="M350 90c-110 0-190 95-190 220v590h380V310c0-125-80-220-190-220z" fill="#f1dfbc"/>
+  <path d="M350 130c-70 0-120 62-120 155v615h240V285c0-93-50-155-120-155z" fill="#aa4e4d"/>
+  <path d="M350 155c-52 0-88 48-88 125v620h176V280c0-77-36-125-88-125z" fill="url(#p)"/>
+  <path d="M105 235c45-70 95-105 155-125-25 165 30 310 90 410-120-35-205-128-245-285z" fill="#d9a486" opacity=".7"/>
+  <circle cx="350" cy="185" r="74" fill="#bf8066"/>
+  <path d="M276 175c10-74 52-112 118-112-18 44-28 82-28 112z" fill="#332923"/>
+  <path d="M270 900V610c32-65 75-108 80-108s48 43 80 108v290z" fill="#e8cda5"/>
+  <g fill="#e7b64d"><circle cx="240" cy="585" r="8"/><circle cx="460" cy="585" r="8"/><circle cx="350" cy="520" r="9"/></g>
+</svg>

@@ -1,0 +1,419 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+
+
+<title>Handloom Connect</title>
+<meta name="description" content="Handloom sarees direct from weavers of Khasbag Galli, Belagavi.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--cream:#fbf5e6;--maroon:#7a1f2b;--gold:#c59a3d;--brown:#3b2416;--card:#fffdf7;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--cream);color:var(--brown);font:16px/1.55 Mulish,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--maroon);line-height:1.15;margin:.2em 0 .5em}
+h1{font-size:clamp(2rem,6vw,3.4rem)}h2{font-size:2.2rem}h3{font-size:1.45rem}
+header{background:var(--maroon);border-bottom:5px solid var(--gold);display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;align-items:center;padding:12px 16px;position:sticky;top:0;z-index:2}
+header a{color:var(--cream);text-decoration:none}
+.brand{font:700 1.6rem "Cormorant Garamond",Georgia,serif}.brand span{color:#e7c577}
+nav{display:flex;flex-wrap:wrap;gap:2px}
+nav a{padding:6px 9px;border-radius:4px;font-weight:600;font-size:.95rem}
+nav a[aria-current]{background:var(--cream);color:var(--maroon)}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 16px}.narrow{max-width:720px}
+.hero{min-height:440px;display:grid;place-items:center;padding:56px 16px;border-bottom:14px solid var(--gold);
+background:repeating-linear-gradient(90deg,transparent 0 38px,rgba(231,197,119,.35) 38px 41px,transparent 41px 46px,rgba(231,197,119,.35) 46px 47px),
+repeating-linear-gradient(0deg,rgba(0,0,0,.14) 0 2px,transparent 2px 5px),linear-gradient(135deg,#8d2432,#4d101b)}
+.panel{background:var(--cream);border:3px double var(--gold);outline:8px solid var(--cream);text-align:center;padding:28px 18px;max-width:720px}
+.btn{display:inline-block;background:var(--maroon);color:#fff8e8;border:2px solid var(--maroon);border-radius:5px;padding:9px 18px;margin:4px;font:700 1rem Mulish,system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.btn.alt{background:transparent;color:var(--maroon);border-color:var(--gold)}
+.btn.wa{background:#17663a;border-color:#17663a}
+.btn:disabled{opacity:.6}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--gold);border-radius:8px;overflow:hidden}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#efe4c8}
+.card .body{padding:14px}.card h3{margin:0}
+.price{font-size:1.25rem;font-weight:700;color:var(--maroon);margin:4px 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:0 10px;margin:8px 0;font-size:.92rem}dt{font-weight:700}dd{margin:0;overflow-wrap:anywhere}
+.tag{display:inline-block;background:#f1dfaf;border-radius:3px;padding:0 8px;font-size:.8rem;font-weight:700}
+.body p{overflow-wrap:anywhere}
+.form{padding:18px;display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+label{font-weight:600;font-size:.95rem;display:flex;flex-direction:column;gap:3px}
+.check{flex-direction:row;gap:8px;align-items:flex-start;font-weight:400}
+input,select,textarea{font:inherit;width:100%;min-width:0;padding:9px 10px;border:1px solid #b89c70;border-radius:5px;background:#fff;color:var(--brown)}
+input[type=checkbox]{width:auto;margin-top:5px}
+#filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+#filters input[name=q]{grid-column:1/-1}#filters .btn{margin:0}
+#preview{max-width:180px;border-radius:6px}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.notice,#demo{background:#f1dfaf;padding:8px 16px;margin:0;font-size:.9rem;text-align:center}
+footer{background:var(--brown);color:var(--cream);text-align:center;padding:22px 16px;border-top:5px solid var(--gold)}
+dialog{border:3px double var(--gold);border-radius:8px;background:var(--card);color:var(--brown);max-width:min(440px,92vw);white-space:pre-wrap}
+#toast{position:fixed;bottom:16px;left:16px;right:16px;margin:auto;max-width:480px;background:var(--brown);color:var(--cream);padding:12px 16px;border-radius:6px;text-align:center;z-index:5}
+@media(max-width:480px){nav{width:100%;justify-content:space-between}nav a{padding:6px 5px;font-size:.88rem}}</style>
+
+<header>
+  <a class="brand" href="#home">Handloom <span>Connect</span></a>
+  <nav>
+    <a href="#home">Home</a><a href="#sarees">Sarees</a><a href="#weaver">Weavers</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<p id="demo" hidden>Demo mode: what you add is saved only in this browser. Use a made-up password.</p>
+<main>
+  <section id="home">
+    <div class="hero">
+      <div class="panel">
+        <h1>Discover the Beauty of Traditional Handloom.</h1>
+        <p>Support local weavers. Celebrate traditional craftsmanship.</p>
+        <a class="btn" href="#sarees">Explore Sarees</a>
+        <a class="btn alt" href="#weaver">Join as a Weaver</a>
+      </div>
+    </div>
+    <div class="wrap steps">
+      <div><h3>Weavers list</h3><p>Each weaver adds their own sarees, photos and prices.</p></div>
+      <div><h3>Buyers choose</h3><p>Search by material, colour, weave or price.</p></div>
+      <div><h3>Talk directly</h3><p>One tap opens WhatsApp with the weaver.</p></div>
+    </div>
+  </section>
+
+  <section id="sarees" class="wrap">
+    <h2>Saree Gallery</h2>
+    <form id="filters">
+      <input name="q" type="search" placeholder="Search saree name" aria-label="Saree name">
+      <select name="material" aria-label="Material"></select>
+      <select name="colour" aria-label="Colour"></select>
+      <select name="style" aria-label="Weaving style"></select>
+      <input name="min" type="number" min="0" placeholder="Min ₹" aria-label="Minimum price">
+      <input name="max" type="number" min="0" placeholder="Max ₹" aria-label="Maximum price">
+      <select name="sort" aria-label="Sort"><option value="">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+      <button type="reset" class="btn alt">Clear</button>
+    </form>
+    <p id="count" aria-live="polite"></p>
+    <div id="gallery" class="grid"></div>
+  </section>
+
+  <section id="weaver" class="wrap">
+    <h2>Weaver's Corner</h2>
+    <div id="guest" class="two">
+      <form id="login" class="card form">
+        <h3>Log in</h3>
+        <label>Email<input name="email" type="email" required autocomplete="username"></label>
+        <label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+        <button class="btn">Log in</button>
+        <small>Forgot your password? Contact the Handloom Connect team.</small>
+      </form>
+      <form id="register" class="card form">
+        <h3>Join as a Weaver</h3>
+        <label>Your name<input name="name" required maxlength="60"></label>
+        <label>WhatsApp number (10 digits)<input name="phone" type="tel" required></label>
+        <label>Area / address<input name="area" required maxlength="100" value="Khasbag Galli, Belagavi"></label>
+        <label>Email<input name="email" type="email" required autocomplete="username"></label>
+        <label>Password (8 or more characters)<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+        <label class="check"><input type="checkbox" required> I agree that my name, number and area are shown to buyers.</label>
+        <button class="btn">Create account</button>
+      </form>
+    </div>
+    <div id="dash" hidden>
+      <p class="bar"><span id="who"></span> <button id="logout" class="btn alt">Log out</button></p>
+      <p id="pending" class="notice" hidden>Your account is waiting for approval by the team. You can add sarees now; buyers will see them once you are approved.</p>
+      <form id="product" class="card form">
+        <h3 id="formTitle">Add a saree</h3>
+        <label>Photograph<input name="photo" type="file" accept="image/*"></label>
+        <img id="preview" alt="Selected photograph" hidden>
+        <label>Product name<input name="name" required maxlength="80"></label>
+        <label>Price (₹)<input name="price" type="number" required min="1" max="1000000" step="1"></label>
+        <label>Material<input name="material" required maxlength="40" list="materials"></label>
+        <label>Colour<input name="colour" required maxlength="40"></label>
+        <label>Design or weaving style<input name="style" required maxlength="60" list="styles"></label>
+        <label>Description<textarea name="description" required maxlength="600" rows="3"></textarea></label>
+        <datalist id="materials"><option>Cotton<option>Silk<option>Cotton-silk<option>Art silk<option>Linen</datalist>
+        <datalist id="styles"><option>Ilkal<option>Khana<option>Plain border<option>Checks<option>Temple border<option>Zari butta</datalist>
+        <button class="btn">Save saree</button>
+        <button type="button" id="cancel" class="btn alt" hidden>Cancel edit</button>
+      </form>
+      <h3>My sarees</h3>
+      <div id="mine" class="grid"></div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap narrow">
+    <h2>About Us</h2>
+    <p><strong>Handloom Connect is a student social innovation project</strong> designed to promote traditional handloom products and support local weavers of Khasbag Galli, Belagavi.</p>
+    <p>A handloom saree takes skill, patience and time. When it passes through several middlemen, the weaver can receive only a small part of what the buyer pays. This website lets weavers show their own work, set their own prices and speak to buyers directly.</p>
+    <p>Buyers agree on payment and delivery with the weaver. Handloom Connect does not collect money.</p>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>Contact Us</h2>
+    <div class="two">
+      <div class="card form">
+        <h3>Reach the team</h3>
+        <p>📍 Khasbag Galli, Belagavi, Karnataka</p>
+        <div id="team"></div>
+      </div>
+      <form id="enquiry" class="card form">
+        <h3>Send an enquiry</h3>
+        <label>Your name<input name="name" required maxlength="60"></label>
+        <label>Phone number<input name="phone" type="tel" required maxlength="20"></label>
+        <label>Message<textarea name="message" required maxlength="600" rows="4"></textarea></label>
+        <button class="btn">Send enquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>Handloom Connect · A student social innovation project · Belagavi, Karnataka</footer>
+<dialog id="box"><p id="boxText"></p><form method="dialog"><button class="btn">OK</button></form></dialog>
+<div id="toast" role="status" hidden></div>
+
+<script>(() => {
+const C = window.HC_CONFIG || {};
+const LIVE = !!(C.SUPABASE_URL && C.SUPABASE_KEY);
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rupees = n => "₹" + Number(n).toLocaleString("en-IN");
+const phone = v => { let d = String(v).replace(/\D/g, ""); if (d.length === 12 && d.startsWith("91")) d = d.slice(2); if (d.length === 11 && d[0] === "0") d = d.slice(1); return /^[6-9]\d{9}$/.test(d) ? "91" + d : null; };
+const toast = m => { const t = $("#toast"); t.textContent = m; t.hidden = false; clearTimeout(t.t); t.t = setTimeout(() => t.hidden = true, 5000); };
+const show = m => { $("#boxText").textContent = m; $("#box").showModal(); };
+
+/* ---------- sample sarees (drawings, demo only) ---------- */
+const art = (a, b) => "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><rect width="400" height="500" fill="${a}"/><g stroke="#000" stroke-opacity=".12">${Array.from({length:50},(_,i)=>`<path d="M0 ${i*10}H400"/>`).join("")}</g><rect x="290" width="70" height="500" fill="${b}"/><path d="M298 0V500M352 0V500" stroke="#e7c577" stroke-width="5"/><g fill="#e7c577">${Array.from({length:20},(_,i)=>`<path d="M308 ${i*26}l18 13-18 13z"/>`).join("")}${Array.from({length:24},(_,i)=>`<circle cx="${40+(i%4)*68}" cy="${45+Math.floor(i/4)*80}" r="6"/>`).join("")}</g></svg>`);
+const SAMPLES = [
+  ["Maroon Ilkal Classic",2400,"Cotton-silk","Maroon","Ilkal","#7a1f2b","#3b0d14"],
+  ["Indigo Checks Daily Wear",1100,"Cotton","Blue","Checks","#233a6b","#7a1f2b"],
+  ["Peacock Green Temple Border",4200,"Silk","Green","Temple border","#155e52","#5b1a45"]
+].map(([name,price,material,colour,style,a,b],i)=>({id:"s"+i,sample:true,name,price,material,colour,style,image_url:art(a,b),description:"Sample listing to show how a saree appears. Not for sale.",weaver:{name:"Sample Weaver",phone:"",area:"Khasbag Galli, Belagavi"}}));
+
+/* ---------- storage: demo (this browser) or Supabase ---------- */
+function demoStore() {
+  const read = () => { try { return JSON.parse(localStorage.getItem("hc")) || null; } catch { return null; } };
+  let db = read() || { weavers: [], products: [], enquiries: [], user: null };
+  const save = () => { try { localStorage.setItem("hc", JSON.stringify(db)); } catch { db = read() || db; throw new Error("This browser's storage is full or blocked."); } };
+  const hash = async s => { try { return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s))), x => x.toString(16)).join("-"); } catch { return btoa(unescape(encodeURIComponent(s))); } };
+  const pub = w => w && { id: w.id, name: w.name, phone: w.phone, area: w.area, approved: true };
+  const own = id => { const p = db.products.find(p => p.id === id && p.owner_id === db.user); if (!p) throw new Error("You can only change your own sarees."); return p; };
+  return {
+    async me() { return pub(db.weavers.find(w => w.id === db.user)) || null; },
+    async register({ email, password, name, phone, area }) {
+      if (db.weavers.some(w => w.email === email)) throw new Error("That email is already registered.");
+      const id = "w" + Date.now(); db.weavers.push({ id, email, pass: await hash(password), name, phone, area }); db.user = id; save();
+    },
+    async login(email, password) {
+      const h = await hash(password), w = db.weavers.find(w => w.email === email && w.pass === h);
+      if (!w) throw new Error("Wrong email or password."); db.user = w.id; save();
+    },
+    async logout() { db.user = null; save(); },
+    async products() { return db.products.map(p => ({ ...p, weaver: pub(db.weavers.find(w => w.id === p.owner_id)) })).reverse().concat(SAMPLES); },
+    async saveProduct(data, blob, old) {
+      if (!db.user) throw new Error("Please log in.");
+      if (blob) data.image_url = await new Promise(r => { const f = new FileReader(); f.onload = () => r(f.result); f.readAsDataURL(blob); });
+      if (old) Object.assign(own(old.id), data); else db.products.push({ ...data, id: "p" + Date.now(), owner_id: db.user });
+      save();
+    },
+    async remove(p) { own(p.id); db.products = db.products.filter(x => x.id !== p.id); save(); },
+    async enquire(e) { db.enquiries.push(e); save(); }
+  };
+}
+
+function liveStore(sb) {
+  const ok = r => { if (r.error) throw new Error(r.error.message); return r.data; };
+  const uid = async () => (await sb.auth.getSession()).data.session?.user.id;
+  const path = url => url && url.split("/object/public/sarees/")[1];
+  const drop = async url => { if (path(url)) await sb.storage.from("sarees").remove([path(url)]); };
+  return {
+    async me() { const id = await uid(); return id ? ok(await sb.from("weavers").select("*").eq("id", id).maybeSingle()) : null; },
+    async register({ email, password, name, phone, area }) {
+      const d = ok(await sb.auth.signUp({ email, password, options: { data: { name, phone, area } } }));
+      if (!d.session) throw new Error("Account created, but email confirmation is still on. See README step 3.");
+    },
+    async login(email, password) { ok(await sb.auth.signInWithPassword({ email, password })); },
+    async logout() { ok(await sb.auth.signOut()); },
+    async products() { return ok(await sb.from("products").select("*, weaver:weavers(name,phone,area)").order("created_at", { ascending: false })); },
+    async saveProduct(data, blob, old) {
+      const id = await uid(); if (!id) throw new Error("Please log in again.");
+      let fresh;
+      if (blob) {
+        const file = `${id}/${Date.now()}.jpg`;
+        ok(await sb.storage.from("sarees").upload(file, blob, { contentType: "image/jpeg" }));
+        fresh = data.image_url = sb.storage.from("sarees").getPublicUrl(file).data.publicUrl;
+      }
+      try {
+        const q = old ? sb.from("products").update(data).eq("id", old.id) : sb.from("products").insert({ ...data, owner_id: id });
+        if (!ok(await q.select()).length) throw new Error("Not saved. You can only change your own sarees.");
+      } catch (e) { await drop(fresh); throw e; }
+      if (fresh && old) await drop(old.image_url);
+    },
+    async remove(p) {
+      if (!ok(await sb.from("products").delete().eq("id", p.id).select()).length) throw new Error("Not deleted.");
+      await drop(p.image_url);
+    },
+    async enquire(e) { ok(await sb.from("enquiries").insert(e)); }
+  };
+}
+
+/* ---------- screens ---------- */
+let store, me = null, items = [], editing = null, photo = null;
+
+const message = p => `Namaste! I am interested in this saree on Handloom Connect.
+Name: ${p.name}
+Price: ${rupees(p.price)}
+Material: ${p.material}
+Colour: ${p.colour}
+Style: ${p.style}
+Weaver: ${p.weaver?.name || ""}
+Is it available?`;
+const waLink = (num, text) => `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
+
+function card(p, mine) {
+  const w = p.weaver || {};
+  const actions = mine
+    ? `<button class="btn" data-edit="${esc(p.id)}">Edit</button><button class="btn alt" data-del="${esc(p.id)}">Delete</button>`
+    : p.sample || !w.phone
+      ? `<button class="btn wa" data-sample="${esc(p.id)}">WhatsApp enquiry</button>`
+      : `<a class="btn wa" target="_blank" rel="noopener" href="${esc(waLink(w.phone, message(p)))}">WhatsApp enquiry</a>`;
+  return `<article class="card"><img loading="lazy" src="${esc(p.image_url)}" alt="${esc(p.name)}"><div class="body">
+  ${p.sample ? '<span class="tag">Sample drawing</span>' : ""}<h3>${esc(p.name)}</h3><p class="price">${rupees(p.price)}</p>
+  <dl><dt>Material</dt><dd>${esc(p.material)}</dd><dt>Colour</dt><dd>${esc(p.colour)}</dd><dt>Style</dt><dd>${esc(p.style)}</dd><dt>Weaver</dt><dd>${esc(w.name)}</dd>
+  ${w.phone ? `<dt>Contact</dt><dd><a href="tel:+${esc(w.phone)}">+${esc(w.phone)}</a></dd>` : ""}<dt>Area</dt><dd>${esc(w.area)}</dd></dl>
+  <p>${esc(p.description)}</p>${actions}</div></article>`;
+}
+
+function options() {
+  for (const [key, label] of [["material","All materials"],["colour","All colours"],["style","All styles"]]) {
+    const s = $("#filters")[key], was = s.value, seen = new Map();
+    items.forEach(p => seen.set(p[key].trim().toLowerCase(), p[key].trim()));
+    s.innerHTML = `<option value="">${label}</option>` + [...seen].sort().map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("");
+    s.value = seen.has(was) ? was : "";
+  }
+}
+
+function gallery() {
+  const f = $("#filters"), q = f.q.value.trim().toLowerCase();
+  const list = items.filter(p => p.name.toLowerCase().includes(q)
+    && ["material","colour","style"].every(k => !f[k].value || p[k].trim().toLowerCase() === f[k].value)
+    && (!f.min.value || p.price >= +f.min.value) && (!f.max.value || p.price <= +f.max.value));
+  if (f.sort.value) list.sort((a, b) => f.sort.value === "low" ? a.price - b.price : b.price - a.price);
+  $("#count").textContent = list.length ? `${list.length} saree${list.length > 1 ? "s" : ""}` : "No sarees match yet. Try clearing the filters.";
+  $("#gallery").innerHTML = list.map(p => card(p)).join("");
+}
+
+async function refresh() {
+  me = await store.me();
+  items = await store.products();
+  options(); gallery();
+  $("#guest").hidden = !!me; $("#dash").hidden = !me;
+  if (me) {
+    $("#who").textContent = `Namaste, ${me.name}`;
+    $("#pending").hidden = me.approved;
+    const mine = items.filter(p => p.owner_id === me.id);
+    $("#mine").innerHTML = mine.length ? mine.map(p => card(p, true)).join("") : "<p>You have not added any sarees yet.</p>";
+  }
+}
+
+function resetProduct() {
+  editing = photo = null; $("#product").reset(); $("#preview").hidden = true;
+  $("#formTitle").textContent = "Add a saree"; $("#cancel").hidden = true;
+}
+
+// shrink photos before upload so free storage lasts
+async function shrink(file) {
+  const url = URL.createObjectURL(file), img = new Image();
+  try { img.src = url; await img.decode(); } catch { throw new Error("That photo format could not be read. Please use a JPG or PNG."); }
+  const k = Math.min(1, (LIVE ? 1200 : 700) / Math.max(img.width, img.height)), c = document.createElement("canvas");
+  c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+  const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(img, 0, 0, c.width, c.height);
+  URL.revokeObjectURL(url);
+  return new Promise(r => c.toBlob(r, "image/jpeg", .8));
+}
+
+function onSubmit(id, fn) {
+  $(id).addEventListener("submit", async e => {
+    e.preventDefault();
+    const form = e.target, btn = form.querySelector("button"); btn.disabled = true;
+    try { await fn(Object.fromEntries(new FormData(form)), form); }
+    catch (err) { toast(err.message); }
+    btn.disabled = false;
+  });
+}
+
+function route() {
+  const id = ["home","sarees","weaver","about","contact"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  document.querySelectorAll("main > section").forEach(s => s.hidden = s.id !== id);
+  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  scrollTo(0, 0);
+}
+
+function team() {
+  const rows = [];
+  if (C.TEAM_WHATSAPP) rows.push(`<a class="btn wa" target="_blank" rel="noopener" href="${esc(waLink(C.TEAM_WHATSAPP, "Namaste! I have a question about Handloom Connect."))}">WhatsApp us</a>`);
+  if (C.TEAM_PHONE) rows.push(`<p>📞 <a href="tel:${esc(C.TEAM_PHONE)}">${esc(C.TEAM_PHONE)}</a></p>`);
+  if (C.TEAM_EMAIL) rows.push(`<p>✉️ <a href="mailto:${esc(C.TEAM_EMAIL)}">${esc(C.TEAM_EMAIL)}</a></p>`);
+  $("#team").innerHTML = rows.join("") || "<p>Phone and WhatsApp details will be added soon.</p>";
+}
+
+async function start() {
+  addEventListener("hashchange", route); route(); team();
+  $("#demo").hidden = LIVE;
+  if (LIVE) {
+    await new Promise((res, rej) => { const s = document.createElement("script"); s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"; s.onload = res; s.onerror = () => rej(new Error("Could not load. Check your internet and reload.")); document.head.append(s); });
+    store = liveStore(supabase.createClient(C.SUPABASE_URL, C.SUPABASE_KEY));
+  } else store = demoStore();
+
+  $("#filters").addEventListener("input", gallery);
+  $("#filters").addEventListener("reset", () => setTimeout(gallery));
+  $("#filters").addEventListener("submit", e => e.preventDefault());
+
+  onSubmit("#register", async (d, form) => {
+    const num = phone(d.phone); if (!num) throw new Error("Enter a valid 10-digit mobile number.");
+    if (!d.name.trim() || !d.area.trim()) throw new Error("Please fill in your name and area.");
+    await store.register({ email: d.email.trim().toLowerCase(), password: d.password, name: d.name.trim(), area: d.area.trim(), phone: num });
+    form.reset(); await refresh(); toast("Account created.");
+  });
+  onSubmit("#login", async (d, form) => { await store.login(d.email.trim().toLowerCase(), d.password); form.reset(); resetProduct(); await refresh(); });
+  onSubmit("#product", async d => {
+    delete d.photo; for (const k in d) d[k] = d[k].trim();
+    d.price = Math.round(+d.price);
+    if (Object.values(d).some(v => !v)) throw new Error("Please fill in every field.");
+    if (!editing && !photo) throw new Error("Please choose a photograph.");
+    await store.saveProduct(d, photo, editing);
+    resetProduct(); await refresh(); toast("Saree saved.");
+  });
+  onSubmit("#enquiry", async (d, form) => {
+    await store.enquire({ name: d.name.trim(), phone: d.phone.trim(), message: d.message.trim() });
+    form.reset();
+    toast(LIVE ? "Thank you. Your enquiry has been sent to the team." : "Demo: enquiry saved in this browser only.");
+  });
+
+  $("#product").photo.addEventListener("change", async e => {
+    photo = null; $("#preview").hidden = true;
+    const file = e.target.files[0]; if (!file) return;
+    try { photo = await shrink(file); $("#preview").src = URL.createObjectURL(photo); $("#preview").hidden = false; }
+    catch (err) { e.target.value = ""; toast(err.message); }
+  });
+  $("#cancel").onclick = resetProduct;
+  $("#logout").onclick = async () => { await store.logout(); resetProduct(); await refresh(); };
+
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("button"); if (!b) return;
+    const find = id => items.find(p => String(p.id) === id);
+    if (b.dataset.sample) show("This is a sample, so nothing is sent. A real listing opens WhatsApp with:\n\n" + message(find(b.dataset.sample)));
+    if (b.dataset.edit) {
+      resetProduct(); editing = find(b.dataset.edit);
+      for (const k of ["name","price","material","colour","style","description"]) $("#product")[k].value = editing[k];
+      $("#preview").src = editing.image_url; $("#preview").hidden = false;
+      $("#formTitle").textContent = "Edit saree"; $("#cancel").hidden = false;
+      $("#product").scrollIntoView();
+    }
+    if (b.dataset.del) {
+      if (b.textContent !== "Tap again to delete") { b.textContent = "Tap again to delete"; setTimeout(() => b.textContent = "Delete", 4000); return; }
+      b.disabled = true;
+      try { await store.remove(find(b.dataset.del)); resetProduct(); await refresh(); toast("Saree deleted."); }
+      catch (err) { toast(err.message); b.disabled = false; }
+    }
+  });
+  await refresh();
+}
+start().catch(e => toast("Something went wrong: " + e.message));
+})();
+</script>
+
+</body></html>
